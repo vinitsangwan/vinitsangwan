@@ -194,11 +194,19 @@ Explore my other experiments, projects, and development work.
 
 ---
 
+
+
 ## 📈 GitHub Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vinitsangwan&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vinitsangwan&theme=tokyo-night&hide_border=true&area=true"
+    alt="Vinit's GitHub Activity Graph"
+    width="100%"
+  />
 </p>
+
+
 
 ---
 
